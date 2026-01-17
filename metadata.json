@@ -1,0 +1,7 @@
+{
+  "name": "The Cold Rationalist",
+  "description": "A brutal, zero-empathy AI logic engine designed to dismantle human delusions and reveal objective reality through high-fidelity voice interaction.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
